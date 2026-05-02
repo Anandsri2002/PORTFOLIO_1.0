@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anand Srivastava | Web Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="nav">
+  <div class="nav-container">
+    <!-- Removed image, text-only logo -->
+    <a href="#" class="logo">Anand Srivastava</a>
+    <nav class="nav-links">
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#about">About</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+    </nav>
+    <button class="menu-btn" id="menu-btn">☰</button>
+  </div>
+</header>
+<main>
+<!-- Hero Banner with Photo -->
+<section class="hero-banner" style="background-image: url(image/AnandImg.jpeg);">
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <p class="intro">Hi, I'm <span class="highlight">Anand Srivastava</span></p>
+    <h3>Full-Stack Web Developer building scalable web apps</h3>
+    <p class="subtitle">I specialize in , HTML, and API's.</p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">View My Work</a>
+      <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+    </div>
+  </div>
+</section>
+
+    <!-- About -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <div class="about-content">
+          <p>I'm a software developer from Sant Kabir Nage, India focused on building performant, user-centric web apps. I love solving hard backend problems and obsessing over frontend details.</p>
+          <p> Currently open to full-stack and backend roles where I can work on systems at scale.</p>
+          <p>When I'm not coding, you'll find me contributing to open source or writing about web performance.</p>
+        </div>
+      </div>
+    </section>
+
+<section id="projects" class="projects">
+  <div class="container">
+    <h2>Featured Projects</h2>
+    <p class="section-subtitle">Things I've built that solved real problems</p>
+    
+    <div class="project-grid">
+      <!-- Project 1: trackin_wallet -->
+      <article class="project-card">
+        <div class="project-top">
+          <h3>trackin_wallet</h3>
+          <div class="project-links">
+            <a href="#" target="_blank" aria-label="Live Demo">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+            <a href="#" target="_blank" aria-label="GitHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12z"/></svg>
+            </a>
+          </div>
+        </div>
+        
+        <p class="project-desc">All-in-one web app for mobile/DTH recharges, bill payments, and wallet tracking with instant status.</p>
+        
+        <div class="project-meta">
+          <div class="meta-block">
+            <span class="meta-label">Problem</span>
+            <p>Users juggle 3-4 apps for different recharges and lose track of payment history.</p>
+          </div>
+          <div class="meta-block">
+            <span class="meta-label">Tech</span>
+            <div class="tech-tags">
+              <span>HTML</span>,<span>Node.js</span>,<span>CSS</span>,<span>MongoDB</span>
+            </div>
+          </div>
+          <div class="meta-block">
+            <span class="meta-label">Key Win</span>
+            <p>Built secure webhook system for real-time transaction updates + auto-retry on failed recharges.</p>
+          </div>
+        </div>
+        
+        <div class="project-impact">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 12"></polyline></svg>
+          Handles 150+ daily transactions • 99.2% success rate
+        </div>
+      </article>
+
+      <!-- Project 2: CHESS -->
+      <article class="project-card">
+        <div class="project-top">
+          <h3>CHESS</h3>
+          <div class="project-links">
+            <a href="#" target="_blank" aria-label="Live Demo">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+            <a href="#" target="_blank" aria-label="GitHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12z"/></svg>
+            </a>
+          </div>
+        </div>
+        
+        <p class="project-desc">Multiplayer chess game for enthusiasts with real-time moves, chat, and ELO rating system.</p>
+        
+        <div class="project-meta">
+          <div class="meta-block">
+            <span class="meta-label">Problem</span>
+            <p>Most online chess sites are cluttered with ads and lack clean UI for casual players.</p>
+          </div>
+          <div class="meta-block">
+            <span class="meta-label">Tech</span>
+            <div class="tech-tags">
+              <span>React.JS</span>,<span>HTML</span>,<span>Node.js</span>,<span>CSS</span>,<span>Tailwind Css</span>
+            </div>
+          </div>
+          <div class="meta-block">
+            <span class="meta-label">Key Win</span>
+            <p>Implemented server-side move validation to prevent cheating.</p>
+          </div>
+        </div>
+        
+        
+      </article>
+
+      <!-- Project 3: geTCal -->
+      <article class="project-card">
+        <div class="project-top">
+          <h3>geTCal</h3>
+          <div class="project-links">
+            <a href="#" target="_blank" aria-label="Live Demo">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+            <a href="#" target="_blank" aria-label="GitHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12z"/></svg>
+            </a>
+          </div>
+        </div>
+        
+        <p class="project-desc">Calorie tracking web app with food database, meal logging, and daily goal analytics.</p>
+        
+        <div class="project-meta">
+          <div class="meta-block">
+            <span class="meta-label">Problem</span>
+            <p>Fitness apps are bloated. Users just want to quickly log meals and see calorie count.</p>
+          </div>
+          <div class="meta-block">
+            <span class="meta-label">Tech</span>
+            <div class="tech-tags">
+              <span>Node.js</span>,<span>Css</span>,<span>Chart.js</span>,<span>Edamam API</span>
+            </div>
+          </div>
+          <div class="meta-block">
+            <span class="meta-label">Key Win</span>
+            <p>Barcode scanner + smart search with 10k+ Indian food items. Loads in <1.2s.</p>
+          </div>
+        </div>
+        
+        <div class="project-impact">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 12"></polyline></svg>
+          1.5k+ meals logged • 4.6★ user rating
+        </div>
+      </article>
+
+      <!-- Project 4: CLICKARO-Productions -->
+      <article class="project-card">
+        <div class="project-top">
+          <h3>CLICKARO-Productions</h3>
+          <div class="project-links">
+            <a href="#" target="_blank" aria-label="Live Demo">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+            <a href="#" target="_blank" aria-label="GitHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12z"/></svg>
+            </a>
+          </div>
+        </div>
+        
+        <p class="project-desc">Portfolio website for a media production house with gallery, client showcase, and booking system.</p>
+        
+        <div class="project-meta">
+          <div class="meta-block">
+            <span class="meta-label">Problem</span>
+            <p>Client needed a fast, visual-first site to showcase video/photography work to brands.</p>
+          </div>
+          <div class="meta-block">
+            <span class="meta-label">Tech</span>
+            <div class="tech-tags">
+              <span>Next.js</span>,<span>Framer Motion</span>,<span>Sanity CMS</span>,<span>Vercel</span>
+            </div>
+          </div>
+          <div class="meta-block">
+            <span class="meta-label">Key Win</span>
+            <p>Lazy-loaded video grid + CMS so client updates portfolio without code. 98 Lighthouse.</p>
+          </div>
+        </div>
+        
+        <div class="project-impact">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 12"></polyline></svg>
+          Increased client inquiries 3x • 0.8s LCP
+        </div>
+      </article>
+
+      <!-- Project 5: AtGlance-Mannequins -->
+      <article class="project-card">
+        <div class="project-top">
+          <h3>AtGlance-Mannequins</h3>
+          <div class="project-links">
+            <a href="#" target="_blank" aria-label="Live Demo">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+          </div>
+        </div>
+        
+        <p class="project-desc"> service booking site for a mannequin repair and manufacturing startup.</p>
+        
+        <div class="project-meta">
+          <div class="meta-block">
+            <span class="meta-label">Problem</span>
+            <p>Startup had no online presence. Retailers couldn’t view catalog or request repairs easily.</p>
+          </div>
+          <div class="meta-block">
+            <span class="meta-label">Tech</span>
+            <div class="tech-tags">
+              <span>React</span>,<span>HTML</span>,<span>CSS 5</span>,<span>NODE.JS</span>
+            </div>
+          </div>
+          <div class="meta-block">
+            <span class="meta-label">Key Win</span>
+            <p>Built custom quote calculator for repairs + inventory system. Mobile-first design.</p>
+          </div>
+        </div>
+        
+        <div class="project-impact">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 12"></polyline></svg>
+          First 50 B2B orders via site • 40% faster quotes
+        </div>
+      </article>
+
+      <!-- Project 6: SOLAR-CALC -->
+      <article class="project-card">
+        <div class="project-top">
+          <h3>SOLAR-CALC</h3>
+          <div class="project-links">
+            <a href="#" target="_blank" aria-label="Live Demo">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+            <a href="#" target="_blank" aria-label="GitHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12z"/></svg>
+            </a>
+          </div>
+        </div>
+        
+        <p class="project-desc">Solar savings calculator + lead-gen platform for homeowners to estimate ROI and get quotes.</p>
+        
+        <div class="project-meta">
+          <div class="meta-block">
+            <span class="meta-label">Problem</span>
+            <p>People don’t know if solar is worth it. Installers lose leads to complex quote forms.</p>
+          </div>
+          <div class="meta-block">
+            <span class="meta-label">Tech</span>
+            <div class="tech-tags">
+              <span>Next.js</span>,<span>TypeScript</span>,<span>Recharts</span>,<span>Google Maps API</span>,<span>leafletmaps</span>,<span>js.PDF</span>,<span>Whatsapp API</span>
+            </div>
+          </div>
+          <div class="meta-block">
+            <span class="meta-label">Key Win</span>
+            <p>Auto-calculates savings using location, roof size, bill amount. Exports PDF report.</p>
+          </div>
+        </div>
+        
+        <div class="project-impact">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 12"></polyline></svg>
+          2,000+ calculations run • 15% lead-to-sale conversion
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Certificates -->
+<section id="certificates" class="certificates">
+  <div class="container">
+    <h2>Certifications</h2>
+    <p class="section-subtitle">Verified skills & credentials</p>
+    
+    <div class="cert-slider-normal">
+      <button class="cert-arrow cert-arrow-left" id="certPrev" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </button>
+      
+      <button class="cert-arrow cert-arrow-right" id="certNext" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+
+      <div class="cert-track-normal" id="certTrack">
+        <div class="cert-card-normal">
+          <div class="cert-image-normal" onclick="openCertLightbox('image/cognos analytics.jpg')">
+            <img src="image/cognos analytics.jpg" alt="Cognos Analytics Certificate">
+            <div class="cert-overlay-normal">
+              <span class="cert-view-text">Click to view</span>
+            </div>
+          </div>
+          <div class="cert-info-normal">
+            <h4>Cognos Analytics</h4>
+            <p class="cert-issuer-normal">IBM</p>
+          </div>
+        </div>
+
+        <div class="cert-card-normal">
+          <div class="cert-image-normal" onclick="openCertLightbox('image/ibm watson studiios.jpg')">
+            <img src="image/ibm watson studiios.jpg" alt="Watson Studio Certificate">
+            <div class="cert-overlay-normal">
+              <span class="cert-view-text">Click to view</span>
+            </div>
+          </div>
+          <div class="cert-info-normal">
+            <h4>Watson Studio</h4>
+            <p class="cert-issuer-normal">IBM</p>
+          </div>
+        </div>
+
+        <div class="cert-card-normal">
+          <div class="cert-image-normal" onclick="openCertLightbox('image/l&t edu tech.jpg')">
+            <img src="image/l&t edu tech.jpg" alt="L&T EduTech Certificate">
+            <div class="cert-overlay-normal">
+              <span class="cert-view-text">Click to view</span>
+            </div>
+          </div>
+          <div class="cert-info-normal">
+            <h4>L&T EduTech Program</h4>
+            <p class="cert-issuer-normal">L&T EduTech</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox Modal - PUT THIS RIGHT AFTER THE SECTION -->
+<div class="cert-lightbox" id="certLightbox">
+  <div class="cert-lightbox-backdrop" onclick="closeCertLightbox()"></div>
+  <button class="cert-lightbox-close" onclick="closeCertLightbox()" type="button">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <line x1="18" y1="6" x2="6" y2="18"></line>
+      <line x1="6" y1="6" x2="18" y2="18"></line>
+    </svg>
+  </button>
+  <img class="cert-lightbox-image" id="certLightboxImage" src="" alt="Certificate">
+</div>
+
+
+    <!-- Tech Stack -->
+    <section id="stack" class="stack">
+      <div class="container">
+        <h2>Tech Stack</h2>
+        <p class="section-subtitle">Tools I use to ship production apps</p>
+        <div class="stack-grid">
+          <div class="stack-item">HTML</div>
+          <div class="stack-item">Node.js</div>
+          <div class="stack-item">SQL</div>
+          <div class="stack-item">Tailwind</div>
+          <div class="stack-item">GraphQL</div>
+          <div class="stack-item">Python</div>
+          <div class="stack-item">CSS</div>
+          <div class="stack-item">API's</div>
+
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Let's Build Something</h2>
+        <p>Have a project or role in mind? I'm always up for a chat.</p>
+        <div class="contact-links">
+          <a href="srivastavanand731@gmail.com" class="btn btn-primary">srivastavanand731@gmail.com</a>
+          <a href="file:///C:/Users/sriva/Downloads/ANAND_RESUME.pdf" class="btn btn-secondary">Resume PDF</a>
+        </div>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/anand-srivastav-04b4b226b/recent-activity/all/" target="_blank">LinkedIn</a>
+          <a href="https://github.com/Anandsri2002" target="_blank">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 All Rights Reserved || Anand Srivastava</p>
+    </div>
+  </footer>
+
+  <!-- Command Palette -->
+  <div id="cmd-palette" class="cmd-palette">
+    <div class="cmd-backdrop"></div>
+    <div class="cmd-modal">
+      <input type="text" id="cmd-input" placeholder="Type a command or search..." autocomplete="off">
+      <ul id="cmd-list">
+        <li data-href="#projects">Go to Projects</li>
+        <li data-href="#about">Go to About</li>
+        <li data-href="#stack">Go to Tech Stack</li>
+        <li data-href="#contact">Go to Contact</li>
+        <li data-href="mailto:you@email.com">Email Me</li>
+        <li data-href="#">Download Resume</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+  <script>
+// Simple direct functions - no event listener BS
+function openCertLightbox(imageSrc) {
+  console.log('Opening:', imageSrc);
+  const lightbox = document.getElementById('certLightbox');
+  const img = document.getElementById('certLightboxImage');
+  
+  if (lightbox && img) {
+    img.src = imageSrc;
+    lightbox.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  } else {
+    alert('Lightbox not found! Check your HTML.');
+  }
+}
+
+function closeCertLightbox() {
+  const lightbox = document.getElementById('certLightbox');
+  const img = document.getElementById('certLightboxImage');
+  
+  if (lightbox) {
+    lightbox.classList.remove('active');
+    document.body.style.overflow = '';
+    setTimeout(() => {
+      if (img) img.src = '';
+    }, 300);
+  }
+}
+
+// Arrows
+document.addEventListener('DOMContentLoaded', () => {
+  const track = document.getElementById('certTrack');
+  const prev = document.getElementById('certPrev');
+  const next = document.getElementById('certNext');
+  
+  if (track && prev && next) {
+    prev.onclick = () => track.scrollBy({ left: -344, behavior: 'smooth' });
+    next.onclick = () => track.scrollBy({ left: 344, behavior: 'smooth' });
+  }
+});
+
+// ESC key
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeCertLightbox();
+});
+</script>
+
+</body>
+</html>
